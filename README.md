@@ -1,2 +1,2 @@
 # janusdevikidia.github.io
-Biography and contact
+Biography and contact.
